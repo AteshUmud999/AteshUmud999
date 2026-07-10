@@ -15,6 +15,8 @@
 
 ## 📁 Projects
 - Mini Quiz App (Python)
+- Crime Data Analysis
+- Movies Data Analysis
 - More coming soon...
 
 ---
